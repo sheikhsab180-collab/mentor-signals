@@ -1,6 +1,5 @@
 {
  "alerts": {
-  "XAU/USD|2026-11-06 12:25": "missed",
   "XAU/USD|2026-11-06 16:30": "missed",
   "XAU/USD|2026-11-09 06:45": "missed",
   "XAU/USD|2026-11-09 11:40": "forming",
@@ -39,7 +38,8 @@
   "XAU/USD|2026-11-26 15:50": "forming",
   "XAU/USD|2026-11-30 08:05": "forming",
   "XAU/USD|2026-11-30 11:35": "missed",
-  "XAU/USD|2026-11-30 15:55": "signal"
+  "XAU/USD|2026-11-30 15:55": "signal",
+  "XAU/USD|2026-12-02 15:25": "forming"
  },
  "hello": "2026-12-02"
 }
